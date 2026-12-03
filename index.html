@@ -1,0 +1,441 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore India | Hill Station Tourism</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f8f5;
+    color: #26352d;
+}
+
+header {
+    background: #123b32;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #b7e4c7;
+}
+
+.hero {
+    height: 90vh;
+    background:
+    linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.45)),
+    url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1800')
+    center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background: #2d8a61;
+    color: white;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #1d6848;
+}
+
+section {
+    padding: 70px 7%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 35px;
+    color: #174d3b;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #69766e;
+}
+
+.search-box {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.search-box input {
+    width: 90%;
+    max-width: 500px;
+    padding: 15px 20px;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    font-size: 16px;
+    outline: none;
+}
+
+.destinations {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 28px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(0,0,0,.1);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
+    color: #176044;
+    font-size: 23px;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    color: #68736d;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.card-content a {
+    color: #218653;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.about {
+    background: #e7f1e9;
+    text-align: center;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.9;
+    font-size: 17px;
+}
+
+.packages {
+    background: white;
+    text-align: center;
+}
+
+.package-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.package {
+    background: #f1f7f2;
+    padding: 30px;
+    border-radius: 15px;
+    width: 280px;
+}
+
+.package h3 {
+    color: #176044;
+    margin-bottom: 15px;
+}
+
+.package p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+}
+
+.contact {
+    background: #123b32;
+    color: white;
+    text-align: center;
+}
+
+.contact h2 {
+    margin-bottom: 15px;
+}
+
+.contact p {
+    margin: 10px;
+}
+
+footer {
+    background: #09251e;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🏔️ Explore India</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#about">About</a>
+        <a href="#packages">Packages</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Discover the Beauty of India</h1>
+        <p>Escape to the mountains. Experience nature. Create memories.</p>
+        <a href="#destinations" class="btn">Explore Destinations</a>
+    </div>
+</section>
+
+<section id="destinations">
+    <div class="section-title">
+        <h2>Popular Hill Stations</h2>
+        <p>Explore India's most beautiful mountain destinations</p>
+    </div>
+
+    <div class="search-box">
+        <input type="text" id="search"
+        placeholder="Search hill stations..."
+        onkeyup="searchPlaces()">
+    </div>
+
+    <div class="destinations" id="destinationList">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?w=700" alt="Manali">
+            <div class="card-content">
+                <h3>Manali</h3>
+                <p>Himachal Pradesh | Snow mountains, adventure sports and beautiful valleys.</p>
+                <a href="https://en.wikipedia.org/wiki/Manali,_Himachal_Pradesh" target="_blank">Explore More →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?w=700" alt="Ooty">
+            <div class="card-content">
+                <h3>Ooty</h3>
+                <p>Tamil Nadu | Famous for tea gardens, pleasant weather and scenic landscapes.</p>
+                <a href="https://en.wikipedia.org/wiki/Ooty" target="_blank">Explore More →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1605649487212-47bdab064df7?w=700" alt="Darjeeling">
+            <div class="card-content">
+                <h3>Darjeeling</h3>
+                <p>West Bengal | Tea plantations, Himalayan views and the famous toy train.</p>
+                <a href="https://en.wikipedia.org/wiki/Darjeeling" target="_blank">Explore More →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1597074866923-dc0589150358?w=700" alt="Munnar">
+            <div class="card-content">
+                <h3>Munnar</h3>
+                <p>Kerala | Lush green tea estates, waterfalls and misty mountain views.</p>
+                <a href="https://en.wikipedia.org/wiki/Munnar" target="_blank">Explore More →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=700" alt="Shimla">
+            <div class="card-content">
+                <h3>Shimla</h3>
+                <p>Himachal Pradesh | Colonial architecture, mountain views and Mall Road.</p>
+                <a href="https://en.wikipedia.org/wiki/Shimla" target="_blank">Explore More →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1581793745862-99fde7fa73d2?w=700" alt="Coorg">
+            <div class="card-content">
+                <h3>Coorg</h3>
+                <p>Karnataka | Coffee plantations, waterfalls and peaceful green forests.</p>
+                <a href="https://en.wikipedia.org/wiki/Kodagu_district" target="_blank">Explore More →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?w=700" alt="Nainital">
+            <div class="card-content">
+                <h3>Nainital</h3>
+                <p>Uttarakhand | Beautiful lakes, boating and breathtaking Himalayan scenery.</p>
+                <a href="https://en.wikipedia.org/wiki/Nainital" target="_blank">Explore More →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=700" alt="Ladakh">
+            <div class="card-content">
+                <h3>Ladakh</h3>
+                <p>Union Territory of Ladakh | High-altitude mountains, monasteries and adventure.</p>
+                <a href="https://en.wikipedia.org/wiki/Ladakh" target="_blank">Explore More →</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <div class="section-title">
+        <h2>About Our Tourism</h2>
+    </div>
+    <p>
+        Welcome to Explore India! We help travellers discover the
+        incredible beauty of India's hill stations. From the snow-covered
+        Himalayas to the green tea gardens of South India, experience
+        unforgettable journeys, peaceful nature and exciting adventures.
+    </p>
+</section>
+
+<section class="packages" id="packages">
+    <div class="section-title">
+        <h2>Popular Travel Packages</h2>
+        <p>Find your perfect mountain getaway</p>
+    </div>
+
+    <div class="package-list">
+        <div class="package">
+            <h3>Manali Adventure</h3>
+            <p>4 Days / 3 Nights</p>
+            <p>Mountain sightseeing and adventure activities.</p>
+            <a href="#contact" class="btn">Enquire Now</a>
+        </div>
+
+        <div class="package">
+            <h3>Kerala Nature Trip</h3>
+            <p>5 Days / 4 Nights</p>
+            <p>Munnar tea gardens and beautiful waterfalls.</p>
+            <a href="#contact" class="btn">Enquire Now</a>
+        </div>
+
+        <div class="package">
+            <h3>Ooty Getaway</h3>
+            <p>3 Days / 2 Nights</p>
+            <p>Explore gardens, lakes and mountain railways.</p>
+            <a href="#contact" class="btn">Enquire Now</a>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Plan Your Next Journey!</h2>
+    <p>Let's make your mountain vacation unforgettable.</p>
+    <p>Email: travel@exploreindia.com</p>
+    <p>Phone: +91 98765 43210</p>
+    <a href="mailto:travel@exploreindia.com" class="btn">
+        Contact Us
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 Explore India Tourism | Discover. Travel. Experience.</p>
+</footer>
+
+<script>
+function searchPlaces() {
+    let input = document.getElementById("search").value.toLowerCase();
+    let cards = document.querySelectorAll(".card");
+
+    cards.forEach(card => {
+        let name = card.querySelector("h3").innerText.toLowerCase();
+        let description = card.querySelector("p").innerText.toLowerCase();
+
+        if (name.includes(input) || description.includes(input)) {
+            card.style.display = "block";
+        } else {
+            card.style.display = "none";
+        }
+    });
+}
+</script>
+
+</body>
+</html>
+
